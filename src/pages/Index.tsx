@@ -3,6 +3,7 @@ import { TimeSeriesChart } from "@/components/TimeSeriesChart";
 import { StatisticalSummary } from "@/components/StatisticalSummary";
 import { CorrelationChart } from "@/components/CorrelationChart";
 import { DistributionChart } from "@/components/DistributionChart";
+import PollutantAnalysis from "@/components/PollutantAnalysis";
 
 const Index = () => {
   return (
@@ -40,6 +41,12 @@ const Index = () => {
             {/* Distribution Analysis */}
             <div className="col-span-1">
               <DistributionChart />
+            </div>
+
+            {/* Pollutant Analysis */}
+            <div className="col-span-2 mt-6">
+              <h2 className="text-xl font-semibold mb-4">Pollutant Analysis</h2>
+              <PollutantAnalysis />
             </div>
           </div>
         </main>
